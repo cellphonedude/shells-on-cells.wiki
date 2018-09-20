@@ -9,7 +9,7 @@ Download latest-raspbian-stretch.zip and unarchive it, delete the archive, then 
 
 Open a terminal window and type:
 
-'$ diskutil list`
+$ diskutil list
 
 Find the disk with the label you want: 
 
@@ -42,11 +42,11 @@ Find the disk with the label you want:
 Find the disk you want and use:
 (In my example my usb adapted for SD cards at this moment is /dev/disk3)
 
-'$ diskutil unmountDisk /dev/rdisk3'
+$ diskutil unmountDisk /dev/rdisk3
 
 To unmount the selected disk you want
 
-'$ sudo dd bs=8m if=~/Downloads/2017-11-29-raspbian-stretch-lite.img of=/dev/rdisk3'
+$ sudo dd bs=8m if=~/Downloads/2017-11-29-raspbian-stretch-lite.img of=/dev/rdisk3
 
 After you put in your password it will work silently until it produces the following output:
 
@@ -69,7 +69,7 @@ Default Pass: raspberry
 
 Upon first login you get a warning to update the password
 
-'$ passwd'
+$ passwd
 
 $ sudo apt update
 $ sudo apt upgrade
@@ -145,7 +145,6 @@ c2$ ssh pi@localhost -p <c2 port for ptdb> -i ~/.ssh/<ptdbkey>
 
 Reboot and netstat your c2 for your ptdb's
 
-``
 ############## C2 Configuration ###############
 
 configure ssh enabled user
@@ -156,7 +155,7 @@ Enable key-based login
 
 Test Connection
 
-netstat -an |grep <c2 port for ptdb>
+$ netstat -an |grep <c2 port for ptdb>
 
 
 
