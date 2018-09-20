@@ -38,7 +38,6 @@ Find the disk with the label you want:
    1:             Windows_FAT_32 RIGHT_DISK              43.5 MB    disk3s1
    2:                      Linux                         31.9 GB    disk3s2
 
-
 Find the disk you want and use:
 (In my example my usb adapted for SD cards at this moment is /dev/disk3)
 
