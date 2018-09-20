@@ -1,6 +1,4 @@
-###############################################
 $$######### Build rpi Image on Mac ############
-###############################################
 
 Download Raspberian:
 https://www.raspberrypi.org/downloads/raspbian/
